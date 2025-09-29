@@ -1,0 +1,26 @@
+# CircleRM Python Dependencies
+# 
+# This file contains the Python dependencies required for the CircleRM application.
+# 
+# IMPORTANT: This project requires Python 3.7+ for f-string support and modern features.
+# 
+# Setup Instructions:
+# 1. Create virtual environment: python -m venv venv
+# 2. Activate virtual environment:
+#    - Windows: venv\Scripts\activate
+#    - macOS/Linux: source venv/bin/activate
+# 3. Install dependencies: pip install -r requirements.txt
+# 
+# Install using: pip install -r requirements.txt
+
+# WinRM client library for Windows Remote Management
+pypsrp>=0.8.1
+
+# Additional dependencies for enhanced functionality
+requests>=2.25.1
+requests-ntlm>=1.1.0
+cryptography>=3.4.8
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# black>=21.0.0 

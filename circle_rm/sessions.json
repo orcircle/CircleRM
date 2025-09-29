@@ -1,0 +1,9 @@
+{
+  "27145719-bb9": {
+    "host": "sgsmasuatweb3",
+    "username": "KNS\\adminmesda",
+    "transport": "ntlm",
+    "port": 5985,
+    "use_https": false
+  }
+}
